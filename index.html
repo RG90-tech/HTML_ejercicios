@@ -1,0 +1,222 @@
+<!doctype html>
+<!-- DOCTYPE -> ayuda al browser a indicar el formato del archivo -->
+<html lang="en">
+  <!-- etiqueta root, english, SEO (Posicionamiento en buscadores de internet) -->
+  <head>
+    <!-- Encabezado Metainformacion, No es visible en el sitio,
+    bots de crawling para buscar tu sitio.
+    -->
+    <meta charset="UTF-8" />
+    <!-- self closing tag -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi sitio web</title>
+  </head>
+  <body>
+    <!-- seccion del cuerpo-->
+
+    <!-- BOX MODEL : Todas las etiquetas son cajas. -->
+
+    <h1>MI EMPRESA</h1>
+    <!-- TEXTO: Encabezado N1 (principal)-->
+    <h2>Estamos para servirte!</h2>
+    <h6>Encabezado 6</h6>
+
+    <p>
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit
+      iusto cum libero ab unde obcaecati excepturi commodi, aliquid assumenda
+      quod? Maiores unde ex numquam est quia a, sint voluptatibus blanditiis!
+    </p>
+
+    <em id="enfatizar1">Enfatizar!</em>
+    <code> int = 10; </code>
+    <em>Codigo HTML</em>
+    <p>
+      Lorem ipsum dolor sit amet consectetur, adipisicing elit. Consequatur,
+      eius?
+    </p>
+    <em>Enfatizar 2!</em>
+    <blockquote>"cita textual"</blockquote>
+    <hr />
+    <!-- horizontal rule-->
+
+    <!-- listas (listas ordenadas y no ordenadas)-->
+
+    <p>A continuacion el nombre de los puntos cardinales</p>
+    <ul>
+      <li>Norte</li>
+      <!-- list item-->
+      <li>Sur</li>
+      <li>Este</li>
+      <li>Oeste</li>
+    </ul>
+    <!-- unordered list-->
+    <ol>
+      <li>primer paso</li>
+      <li>segundo paso</li>
+      <li>tercer paso</li>
+    </ol>
+    <!-- ordered list-->
+
+    <dl>
+      <!-- description list-->
+      <dt>
+        <!-- description term -->
+        ABACO
+      </dt>
+      <dd>
+        <!-- Description definition -->
+        El abaco es un instrumento que nos permite contar ...
+      </dd>
+    </dl>
+
+    <hr />
+    <!-- LINKS-->
+    <a href="https://www.google.com">
+      GOOGLE
+      <!-- anchor tag-->
+    </a>
+    <a href="#">HOME</a>
+    <a href="#enfatizar1">Saltar </a>
+    <a href="mailto:example@misitio.com">escribe un correo!</a>
+    <img
+      src="https://static.vecteezy.com/system/resources/thumbnails/008/695/917/small/no-image-available-icon-simple-two-colors-template-for-no-image-or-picture-coming-soon-and-placeholder-illustration-isolated-on-white-background-vector.jpg"
+      alt="es una imagen de placeholder en colores"
+    />
+
+    <hr />
+
+    <!-- layout-->
+    <header>
+      <img src="" alt="logo" />
+      <h1>TITULO</h1>
+      <nav>
+        <!-- navigation-->
+      </nav>
+    </header>
+    <main></main>
+    <footer>Copyright, About, Fundadores, links, redes sociales</footer>
+
+    <div>
+      <!-- contenedor o caja generica, son tu mejor herramienta para estilos
+            es un contenedor de bloque 
+            -->
+    </div>
+
+    <span>
+      <!-- caja generica, que solo ocupa el contenido que se encuentra dentro de esta caja, es un contenedor en linea -->
+    </span>
+
+    <hr />
+    <!-- TABLES-->
+
+    <table>
+      <caption>
+        Caption
+      </caption>
+      <thead>
+        Titulo de la tabla
+      </thead>
+      <tbody>
+        <tr>
+          <!--table row -->
+          <td>
+            <!-- table data -->
+            Lunes
+          </td>
+          <td>
+            <!-- table data -->
+            8-12 hrs
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <!-- table data -->
+            Martes
+          </td>
+          <td>
+            <!-- table data -->
+            12-15 hrs
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <!-- table data -->
+            Miercoles
+          </td>
+          <td>
+            <!-- table data -->
+            09-13 hrs
+          </td>
+        </tr>
+      </tbody>
+      <tfoot></tfoot>
+    </table>
+
+    <hr />
+
+    <!-- formularios -->
+
+    <form>
+      <label for="nombre">Nombre: </label>
+      <input required id="nombre" type="text" />
+      <select name="paises">
+        <!-- Dropdown -->
+        <option value="MX">Mexico</option>
+        <option value="US">US</option>
+        <option value="CA">Canada</option>
+      </select>
+
+      <textarea rows="3"></textarea>
+      <button>Enviar</button>
+    </form>
+    <hr />
+    <!-- elementos de media -->
+    <iframe
+      width="560"
+      height="315"
+      src="https://www.youtube.com/embed/GNJtPFXUnm4?si=y7bPhE2Qkj7qwkvV"
+      title="YouTube video player"
+      frameborder="0"
+      allow="
+        accelerometer;
+        autoplay;
+        clipboard-write;
+        encrypted-media;
+        gyroscope;
+        picture-in-picture;
+        web-share;
+      "
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen
+    ></iframe>
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <p>Audio</p>
+    <audio 
+    id="audio-t-rex"
+    controls 
+    src="https://samplelib.com/mp3/sample-3s.mp3"
+    ></audio>
+
+    <details>
+        <!-- accordion -->
+        <summary>Saber mas...</summary>
+        Contenido adicional al presionar Saber mas ..
+    </details>
+
+    <!-- <figure>
+  <figcaption>Listen to the T-Rex:</figcaption>
+  <audio controls src="https://samplelib.com/mp3/sample-3s.mp3"></audio>
+  <a href="https://samplelib.com/mp3/sample-3s.mp3"> Download audio </a>
+</figure>
+</body>
+  <footer><!-- pie --></footer>
+</html>
+
+<!-- SEPARATION OF CONCERNS (buena practica)-->
+<!-- ARIA Labels -- Accesibilidad. -->
+ 
