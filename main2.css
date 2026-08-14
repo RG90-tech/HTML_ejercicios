@@ -1,0 +1,30 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.contenedor-principal {
+    background-color: lightblue;
+    width: 800px;
+    height: 200px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 10px;
+}
+
+.caja {
+    background-color: aquamarine;
+    width: 60px;
+    height: 60px;
+}
+
+.contenedor-principal-2 {
+    background-color: lightpink;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    height: 100vh;
+}
