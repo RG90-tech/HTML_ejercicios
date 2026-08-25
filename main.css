@@ -1,0 +1,27 @@
+.columna {
+    background-color: lightblue;
+}
+
+.col-a {
+    background-color: lightcoral;
+}
+.col-b {
+    background-color: lightgrey;
+}
+
+.col-c {
+    background-color: blueviolet;
+}
+
+.col-d {
+    background-color: lightseagreen;
+}
+
+.col-e {
+    background-color: lightsalmon;
+}
+
+.carousel-item img{
+    height: 400px;
+    object-fit: contain;
+}
