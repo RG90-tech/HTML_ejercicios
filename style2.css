@@ -1,0 +1,70 @@
+/* rgb - red, green, blue */
+html {
+  font-size: 16px;
+  padding: 15px;
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+}
+
+body {
+  background-color: #2350b8;
+}
+
+.tarjeta-perfil {
+  border-radius: 15px;
+  border: 1px solid #a6a698;
+  padding: 15px;
+  background-color: white;
+  display: flex; 
+  gap: 20px;
+  align-items: center;
+}
+
+.avatar {
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  background-image: url("https://images.icon-icons.com/2438/PNG/512/boy_avatar_icon_148455.png");
+  background-size: cover;
+}
+
+.info > h3 {
+    font-size: 1.5rem;
+} 
+
+.info > button {
+    background-color: #f46309;
+    padding: 7px;
+    border-radius: 15px;
+    color: white;
+    font-size: 1rem;
+    border: 5px solid white;
+}
+
+.info > p {
+    font-size: 1.3rem;
+}
+
+@media (max-width: 400px) {
+    .info > button {
+        width: 100%;
+        background-color: red;   
+    }
+    .tarjeta-perfil {
+    flex-direction: column;
+    line-height: 0.5rem;
+    }
+    .info {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        line-height: 1;
+        justify-content: center;
+    }
+    .info > h3, 
+    p {
+        margin: 15px;
+        text-align: center;
+     }
+}
