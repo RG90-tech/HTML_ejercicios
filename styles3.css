@@ -1,0 +1,18 @@
+.cuadrado {
+    width: 70px;
+    height: 70px;
+    background-color: blue;
+  display: inline-block;
+  margin: 0 0.5rem;
+
+  /*animation-name: animate__swing;*/
+}
+
+@keyframes bounce {
+    0% {transform: scale(1)
+    }
+    50% {transform: scale(1.5) 
+    }
+    100%{ transform: scale(1)
+    }
+}
